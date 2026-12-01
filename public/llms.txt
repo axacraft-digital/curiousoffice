@@ -11,6 +11,7 @@ Curious Office is an investment studio and venture lab founded and operated by K
 - AI-enabled Healthcare & Biotech
 - Next-generation Consumer Applications
 - Advanced GTM-Engineering (Lead Gen) Pipelines
+- Services & E-commerce
 
 ## Active Ventures
 
@@ -19,6 +20,7 @@ Curious Office is an investment studio and venture lab founded and operated by K
 - Axacraft: Digital studio, launched 2022. Clients include LG
 - Zeitcore: Purpose-built data hub for Shopify Plus merchants
 - Pitform: Operating system for automotive event organizers — registration, check-in, voting, and results
+- TradeCraft Agents: Websites, local search, and ads for local service businesses, counted in booked jobs
 
 ## Acquisitions
 
