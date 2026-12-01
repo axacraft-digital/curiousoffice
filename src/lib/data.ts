@@ -11,6 +11,7 @@ export const focusAreas = [
   "AI-enabled Healthcare & Biotech",
   "Next-generation Consumer Applications",
   "Advanced GTM-Engineering (Lead Gen) Pipelines",
+  "Services & E-commerce",
 ];
 
 export const ventures = [
@@ -40,6 +41,12 @@ export const ventures = [
     url: "https://pitform.com",
     description:
       "Operating system for automotive event organizers — registration, check-in, voting, and results",
+  },
+  {
+    name: "TradeCraft Agents",
+    url: "https://tradecraftagents.com",
+    description:
+      "Websites, local search, and ads for local service businesses, counted in booked jobs",
   },
 ];
 

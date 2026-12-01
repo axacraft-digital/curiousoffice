@@ -61,9 +61,10 @@ export default function RootLayout({
     founder: {
       "@id": "https://www.kellysmith.com/#person",
     },
-    subOrganization: {
-      "@id": "https://www.axacraft.com/#organization",
-    },
+    subOrganization: [
+      { "@id": "https://www.axacraft.com/#organization" },
+      { "@id": "https://tradecraftagents.com/#organization" },
+    ],
     address: {
       "@type": "PostalAddress",
       addressLocality: "Meridian",
