@@ -22,31 +22,30 @@ Curious Office is an investment studio and venture lab founded and operated by K
 - Pitform: Operating system for automotive event organizers — registration, check-in, voting, and results
 - TradeCraft Agents: Websites, local search, and ads for local service businesses, counted in booked jobs
 
-## Acquisitions
+## Portfolio
 
-- Buuteeq: Acquired by Priceline
-- Fanzter: Acquired by ESPN
+Twenty investments. Fourteen sold.
+
 - Shelfari: Acquired by Amazon (2008)
-- Sparkbuy: Acquired by Google
-- thePlatform: Acquired by Comcast
-- Imagekind: Acquired by CafePress
+- Sparkbuy: Acquired by Google (2011)
+- thePlatform: Acquired by Comcast (2006)
+- Fanzter: Acquired by ESPN (2014)
+- Buuteeq: Acquired by Priceline (2014)
+- Moz: Acquired by iContact (2021)
+- Imagekind: Acquired by CafePress (2008)
 - Elli: Acquired by The Knot
-- Inkd: Acquired by AlphaGraphics
-- Wishpot: Acquired by Lockerz
-- Moz: Acquired by Localogy
-
-## Investments
-
-- Bonanza (sold 2023)
-- Zapd (Apple App of the Week)
-- RealSelf
-- Glympse (location sharing)
-- Rouxbe (online cooking school)
-- Scoutzie (YC 2012)
-- Freak'n Genius
-- MadRaces
-- FeedDigest (RSS aggregation)
-- ooBible (digital content platform)
+- Wishpot: Acquired by Lockerz (2012)
+- Inkd: Acquired by AlphaGraphics (2013)
+- Zapd: Acquired by RealSelf (2013)
+- MadRaces: Acquired by Betaworks
+- FeedDigest: Acquired by Informer Technologies (2007)
+- Bonanza: Sold 2023
+- RealSelf: Raised $42M
+- Glympse: Raised $31M
+- Freak'n Genius: Raised $1.25M
+- ooBible: Raised $600K
+- Rouxbe
+- Scoutzie
 
 ## Contact
 

@@ -50,30 +50,38 @@ export const ventures = [
   },
 ];
 
-export const acquisitions = [
-  { name: "Buuteeq", acquirer: "Priceline" },
-  { name: "Fanzter", acquirer: "ESPN" },
-  { name: "Shelfari", acquirer: "Amazon", year: "2008" },
-  { name: "Sparkbuy", acquirer: "Google" },
-  { name: "thePlatform", acquirer: "Comcast" },
-  { name: "Imagekind", acquirer: "CafePress" },
-  { name: "Elli", acquirer: "The Knot" },
-  { name: "Inkd", acquirer: "AlphaGraphics" },
-  { name: "Wishpot", acquirer: "Lockerz" },
-  { name: "Moz", acquirer: "Localogy" },
-];
+export type PortfolioCompany = {
+  name: string;
+  acquirer?: string;
+  year?: string;
+  note?: string;
+};
 
-export const investments = [
+// One list, ordered by weight: sold companies first (best-known acquirers
+// lead), then private companies by capital raised. The right column only ever
+// says "acquirer + year" or "raised $N"; leave it blank when neither is known.
+// If the counts change, update the summary line in page.tsx and llms.txt.
+export const portfolio: PortfolioCompany[] = [
+  { name: "Shelfari", acquirer: "Amazon", year: "2008" },
+  { name: "Sparkbuy", acquirer: "Google", year: "2011" },
+  { name: "thePlatform", acquirer: "Comcast", year: "2006" },
+  { name: "Fanzter", acquirer: "ESPN", year: "2014" },
+  { name: "Buuteeq", acquirer: "Priceline", year: "2014" },
+  { name: "Moz", acquirer: "iContact", year: "2021" },
+  { name: "Imagekind", acquirer: "CafePress", year: "2008" },
+  { name: "Elli", acquirer: "The Knot" },
+  { name: "Wishpot", acquirer: "Lockerz", year: "2012" },
+  { name: "Inkd", acquirer: "AlphaGraphics", year: "2013" },
+  { name: "Zapd", acquirer: "RealSelf", year: "2013" },
+  { name: "MadRaces", acquirer: "Betaworks" },
+  { name: "FeedDigest", acquirer: "Informer Technologies", year: "2007" },
   { name: "Bonanza", note: "sold 2023" },
-  { name: "Zapd", note: "Apple App of the Week" },
-  { name: "RealSelf" },
-  { name: "Glympse", note: "location sharing" },
-  { name: "Rouxbe", note: "online cooking school" },
-  { name: "Scoutzie", note: "YC 2012" },
-  { name: "Freak'n Genius" },
-  { name: "MadRaces" },
-  { name: "FeedDigest", note: "RSS aggregation" },
-  { name: "ooBible", note: "digital content platform" },
+  { name: "RealSelf", note: "raised $42M" },
+  { name: "Glympse", note: "raised $31M" },
+  { name: "Freak'n Genius", note: "raised $1.25M" },
+  { name: "ooBible", note: "raised $600K" },
+  { name: "Rouxbe" },
+  { name: "Scoutzie" },
 ];
 
 export const contact = {
