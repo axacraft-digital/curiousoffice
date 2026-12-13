@@ -2,8 +2,7 @@ import {
   siteConfig,
   focusAreas,
   ventures,
-  acquisitions,
-  investments,
+  portfolio,
   contact,
 } from "@/lib/data";
 import { LocalTime } from "./local-time";
@@ -110,43 +109,33 @@ export default function Home() {
       <section className="mb-24 sm:mb-32">
         <SectionLabel index="03">Portfolio</SectionLabel>
 
-        <h3 className="mb-4 font-serif text-lg sm:text-xl tracking-tight">
-          Acquisitions
-        </h3>
-        <div className="mb-16 divide-y divide-border sm:mb-20">
-          {acquisitions.map((company) => (
-            <div
-              key={company.name}
-              className="flex items-baseline justify-between gap-4 py-2.5"
-            >
-              <span className="text-sm">{company.name}</span>
-              <span className="font-serif text-[15px] italic text-muted">
-                {company.acquirer}
-                {company.year && (
-                  <span className="not-italic font-sans text-sm tabular-nums text-subtle">
-                    {" "}
-                    {company.year}
-                  </span>
-                )}
-              </span>
-            </div>
-          ))}
-        </div>
-
-        <h3 className="mb-4 font-serif text-lg sm:text-xl tracking-tight">
-          Investments
-        </h3>
+        <p className="mb-4 font-serif text-lg sm:text-xl tracking-tight">
+          Twenty investments. Fourteen sold.
+        </p>
         <div className="divide-y divide-border">
-          {investments.map((company) => (
+          {portfolio.map((company) => (
             <div
               key={company.name}
               className="flex items-baseline justify-between gap-4 py-2.5"
             >
               <span className="text-sm">{company.name}</span>
-              {company.note && (
-                <span className="text-right text-sm text-muted">
-                  {company.note}
+              {company.acquirer ? (
+                <span className="text-right font-serif text-[15px] italic text-muted">
+                  <span className="sr-only">acquired by </span>
+                  {company.acquirer}
+                  {company.year && (
+                    <span className="not-italic font-sans text-sm tabular-nums text-subtle">
+                      {" "}
+                      {company.year}
+                    </span>
+                  )}
                 </span>
+              ) : (
+                company.note && (
+                  <span className="text-right text-sm text-muted">
+                    {company.note}
+                  </span>
+                )
               )}
             </div>
           ))}
