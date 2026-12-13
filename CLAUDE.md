@@ -32,8 +32,8 @@ Content is duplicated by hand. When you change a venture, portfolio company, foc
 
 ## Design rules
 
-- Dark theme only. Typography and whitespace are the design: no images, illustrations or decorative graphics in the page body. The favicon and OG image are the exceptions.
-- Two typefaces: Inter (sans, body and labels) and Source Serif 4 (name, tagline, portfolio summary line, acquirer names, one italic pull line in Approach).
+- Dark theme only. Typography and whitespace are the design: no images, illustrations or decorative graphics in the page body. The logo mark at the top of the header (inline SVG in `page.tsx`), the favicon and the OG image are the exceptions.
+- Two typefaces: Inter (sans, body and labels) and Source Serif 4 (headline, portfolio summary line, acquirer names, one italic pull line in Approach).
 - Monochrome, no accent color. Use the tokens in `globals.css`. Any text must meet at least 4.5:1 against `--background`, so nothing dimmer than `--subtle` (#8f8f8f). `--border` is for hairlines only and never for text.
 - Section labels are numbered (`01`–`05`) with a hairline that runs to the right edge. Renumber them if you add or remove a section.
 - Interaction stays quiet: underlines brighten on hover, the ↗ on external links nudges, and keyboard focus has a visible outline. No scroll animations, no menus.

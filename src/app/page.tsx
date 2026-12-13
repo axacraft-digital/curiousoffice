@@ -31,20 +31,33 @@ function Arrow() {
   );
 }
 
+function Logo() {
+  return (
+    <svg
+      role="img"
+      aria-label="Curious Office"
+      viewBox="0 0 760.5 779"
+      className="h-10 w-auto sm:h-12"
+      fill="currentColor"
+    >
+      <path d="M389.7,779h253.2v-195.8h-253.2c-106.2,0-193.9-87-193.9-193.3s87.6-194.1,193.9-194.1h253.2V0h-253.2C175.4,0,0,175.7,0,389.9s175.3,389.1,389.7,389.1h0Z" />
+      <path d="M408,389.9c0,97.3,78.9,175.7,176.2,175.7s176.2-78.3,176.2-175.7-78.9-176.4-176.2-176.4-176.2,79.1-176.2,176.4Z" />
+    </svg>
+  );
+}
+
 export default function Home() {
   return (
     <main className="mx-auto max-w-[680px] px-6 py-24 sm:py-32 md:py-40">
       {/* Header */}
       <header className="mb-24 sm:mb-32">
-        <h1 className="font-serif text-2xl sm:text-3xl tracking-tight">
-          {siteConfig.name}
-        </h1>
-        <p className="mt-4 font-serif text-lg sm:text-xl italic text-muted text-balance">
+        <Logo />
+        <h1 className="mt-8 font-serif text-2xl sm:text-3xl tracking-tight text-balance">
           {siteConfig.tagline}
-        </p>
+        </h1>
         <p className="mt-6 text-base leading-relaxed text-muted">
-          We believe the best seed stage investor partners are builders
-          themselves. We work alongside founders from the earliest stages —
+          We have been operating as seed-stage investor partners and builders
+          since 2007. We work alongside founders from the earliest stages —
           providing capital, strategic guidance, and decades of experience
           building digital products. Founded and operated by{" "}
           <a
