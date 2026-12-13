@@ -16,11 +16,9 @@ Curious Office is an investment studio and venture lab founded and operated by K
 ## Active Ventures
 
 - Teligant: Advanced telehealth commerce platform
-- Hedfirst: Telehealth combining licensed providers with AI-driven analysis, labs, and prescriptions
 - Axacraft: Digital studio, launched 2022. Clients include LG
-- Zeitcore: Purpose-built data hub for Shopify Plus merchants
-- Pitform: Operating system for automotive event organizers — registration, check-in, voting, and results
 - TradeCraft Agents: Websites, local search, and ads for local service businesses, counted in booked jobs
+- Pitform: Operating system for automotive event organizers — registration, check-in, voting, and results
 
 ## Portfolio
 
@@ -44,8 +42,8 @@ Twenty investments. Fourteen sold.
 - Glympse: Raised $31M
 - Freak'n Genius: Raised $1.25M
 - ooBible: Raised $600K
-- Rouxbe
-- Scoutzie
+- Rouxbe: Private
+- Scoutzie: YC 2012
 
 ## Contact
 

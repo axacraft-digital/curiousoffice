@@ -21,32 +21,21 @@ export const ventures = [
     description: "Advanced telehealth commerce platform",
   },
   {
-    name: "Hedfirst",
-    url: "https://www.hedfirst.com",
-    description:
-      "Telehealth combining licensed providers with AI-driven analysis, labs, and prescriptions",
-  },
-  {
     name: "Axacraft",
     url: "https://www.axacraft.com",
     description: "Digital studio, launched 2022. Clients include LG",
-  },
-  {
-    name: "Zeitcore",
-    url: "https://www.zeitcore.com",
-    description: "Purpose-built data hub for Shopify Plus merchants",
-  },
-  {
-    name: "Pitform",
-    url: "https://pitform.com",
-    description:
-      "Operating system for automotive event organizers — registration, check-in, voting, and results",
   },
   {
     name: "TradeCraft Agents",
     url: "https://tradecraftagents.com",
     description:
       "Websites, local search, and ads for local service businesses, counted in booked jobs",
+  },
+  {
+    name: "Pitform",
+    url: "https://pitform.com",
+    description:
+      "Operating system for automotive event organizers — registration, check-in, voting, and results",
   },
 ];
 
@@ -59,7 +48,8 @@ export type PortfolioCompany = {
 
 // One list, ordered by weight: sold companies first (best-known acquirers
 // lead), then private companies by capital raised. The right column only ever
-// says "acquirer + year" or "raised $N"; leave it blank when neither is known.
+// says "acquirer + year" or "raised $N", with a short note ("private",
+// "YC 2012") where neither is known.
 // If the counts change, update the summary line in page.tsx and llms.txt.
 export const portfolio: PortfolioCompany[] = [
   { name: "Shelfari", acquirer: "Amazon", year: "2008" },
@@ -80,8 +70,8 @@ export const portfolio: PortfolioCompany[] = [
   { name: "Glympse", note: "raised $31M" },
   { name: "Freak'n Genius", note: "raised $1.25M" },
   { name: "ooBible", note: "raised $600K" },
-  { name: "Rouxbe" },
-  { name: "Scoutzie" },
+  { name: "Rouxbe", note: "private" },
+  { name: "Scoutzie", note: "YC 2012" },
 ];
 
 export const contact = {
