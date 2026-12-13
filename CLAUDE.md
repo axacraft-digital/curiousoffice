@@ -18,7 +18,7 @@ npm run build
 - `src/app/page.tsx` — the whole page. The intro and Approach paragraphs are written inline here, not pulled from `data.ts`.
 - `src/app/layout.tsx` — fonts, metadata, JSON-LD, Vercel Analytics.
 - `src/app/globals.css` — color tokens (see the contrast table at the top of the file).
-- `src/app/opengraph-image.tsx`, `robots.ts`, `sitemap.ts`, `not-found.tsx`.
+- `src/app/opengraph-image.png` (static, exported from design; alt text in `opengraph-image.alt.txt`), `robots.ts`, `sitemap.ts`, `not-found.tsx`.
 - `public/llms.txt` — plain-text copy of the site for LLMs.
 
 ## Keep in sync
@@ -28,7 +28,7 @@ Content is duplicated by hand. When you change a venture, acquisition, investmen
 - `src/lib/data.ts`
 - `public/llms.txt`
 - `src/app/layout.tsx` (metadata and JSON-LD) if the tagline or location changes
-- `src/app/opengraph-image.tsx` if the tagline changes
+- `src/app/opengraph-image.png` (re-export from design) and `opengraph-image.alt.txt` if the tagline changes
 
 ## Design rules
 
